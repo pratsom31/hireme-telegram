@@ -1,0 +1,82 @@
+name: HireMe
+
+on:
+  schedule:
+    # GitHub may delay or skip scheduled runs on busy days; "Run workflow" always works.
+    - cron: "17 */4 * * *"     # full scan every 4 hours
+    - cron: "*/30 * * * *"     # reply check: answers "cv 12" / "review 12" within about 30 minutes
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "scan (default) | replies (only answer your Telegram messages) | test (send a hello message)"
+        required: false
+        default: "scan"
+
+# One run at a time: the tracker lives in one cache, two overlapping runs would lose changes.
+# Both kinds of run answer your replies first, so a skipped queued run loses nothing.
+concurrency:
+  group: hireme
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  hireme:
+    # Forks of a public repo: Actions is OFF until you enable it in the Actions tab.
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install --quiet -r requirements.txt
+
+      - name: Restore memory
+        uses: actions/cache/restore@v4
+        with:
+          path: .state/hireme.json
+          key: hireme-state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: hireme-state-
+
+      # Your real profile is a repo secret (PROFILE_JSON), never a committed file.
+      - name: Write profile
+        env:
+          PROFILE_JSON: ${{ secrets.PROFILE_JSON }}
+        run: |
+          if [ -n "$PROFILE_JSON" ]; then printf '%s' "$PROFILE_JSON" > profile.json; fi
+
+      - name: Run
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}          # optional (linkedin source)
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'groq' }}
+          LLM_MODEL: ${{ vars.LLM_MODEL }}
+          HIREME_TRIAGE_MODEL: ${{ vars.HIREME_TRIAGE_MODEL }}
+          HIREME_SOURCES: ${{ vars.HIREME_SOURCES }}         # optional; default adzuna,arbeitnow
+          HIREME_MAX_MSGS: ${{ vars.HIREME_MAX_MSGS }}       # optional; default 5 cards + 1 digest per run
+          SCHEDULE: ${{ github.event.schedule }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          if [ "$MODE" = "test" ]; then
+            python -m bots.hireme --test
+          elif [ "$MODE" = "replies" ] || [ "$SCHEDULE" = "*/30 * * * *" ]; then
+            python -m bots.hireme --replies-only
+          else
+            python -m bots.hireme
+          fi
+
+      - name: Save memory
+        if: always() && hashFiles('.state/hireme.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .state/hireme.json
+          key: hireme-state-${{ github.run_id }}-${{ github.run_attempt }}

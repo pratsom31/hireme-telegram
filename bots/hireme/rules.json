@@ -1,0 +1,203 @@
+{
+ "roles": {
+  "title": "\\b(sdr|bdr|sales development|business development|account (?:executive|manager|development)|sales engineer|solutions? (?:engineer|consultant|architect)|pre-?sales|customer success|machine learning|ml engineer|mlops|data scientist|data analyst|research scientist|ai engineer|applied ai|ai solutions|forward[- ]deployed|junior (?:\\w+ ){0,2}(?:data|ml|machine|ai|sales|business|account|solutions|developer))\\b",
+  "exclude": "\\b(senior|sr\\.?|lead(?! ?gen)|enterprise|strategic|director|vp|vice president|head of|principal|staff|chief|senior manager|iii|iv|federal|recruit\\w*|counsel|legal|finance|accountant|payroll|designer|marketing manager)\\b"
+ },
+ "scoring": {
+  "weights": {
+   "cv_match": 0.35,
+   "north_star": 0.25,
+   "comp": 0.15,
+   "culture": 0.15,
+   "red_flags": 0.1
+  },
+  "archetypes": [
+   "AI Platform / LLMOps",
+   "Agentic / Automation",
+   "Technical AI PM",
+   "AI Solutions Architect",
+   "AI Forward Deployed",
+   "AI Transformation",
+   "ML / Data Science",
+   "Sales / Solutions Engineering",
+   "Other"
+  ],
+  "ai_family": "\\b(ai|a\\.i\\.|ml|llm|genai|gen ai|generative|machine learning|data scien\\w*|forward[- ]deployed|solutions? engineer|sales engineer)\\b",
+  "senior": "\\b(senior|sr\\.?|lead|principal|staff|head of|director|vp|chief|manager|iii|iv)\\b",
+  "account_roles": "\\b(?<!key )(account manager|customer success manager)\\b"
+ },
+ "languages": {
+  "names": {
+   "german": [
+    "german",
+    "deutsch"
+   ],
+   "french": [
+    "french",
+    "français",
+    "francais"
+   ],
+   "italian": [
+    "italian",
+    "italiano"
+   ],
+   "dutch": [
+    "dutch",
+    "nederlands",
+    "flemish"
+   ],
+   "swedish": [
+    "swedish",
+    "svenska"
+   ],
+   "norwegian": [
+    "norwegian",
+    "norsk"
+   ],
+   "danish": [
+    "danish",
+    "dansk"
+   ],
+   "finnish": [
+    "finnish",
+    "suomi"
+   ],
+   "portuguese": [
+    "portuguese",
+    "português",
+    "portugues"
+   ],
+   "polish": [
+    "polish",
+    "polski"
+   ],
+   "czech": [
+    "czech"
+   ],
+   "russian": [
+    "russian"
+   ],
+   "turkish": [
+    "turkish"
+   ],
+   "arabic": [
+    "arabic"
+   ],
+   "chinese": [
+    "chinese",
+    "mandarin",
+    "cantonese"
+   ],
+   "japanese": [
+    "japanese"
+   ],
+   "korean": [
+    "korean"
+   ],
+   "greek": [
+    "greek"
+   ],
+   "romanian": [
+    "romanian"
+   ],
+   "hungarian": [
+    "hungarian"
+   ],
+   "hebrew": [
+    "hebrew"
+   ],
+   "spanish": [
+    "spanish",
+    "español",
+    "espanol",
+    "castellano"
+   ],
+   "catalan": [
+    "catalan",
+    "català",
+    "catala"
+   ],
+   "basque": [
+    "basque",
+    "euskera"
+   ],
+   "galician": [
+    "galician",
+    "galego"
+   ],
+   "ukrainian": [
+    "ukrainian"
+   ],
+   "bulgarian": [
+    "bulgarian"
+   ],
+   "croatian": [
+    "croatian"
+   ],
+   "serbian": [
+    "serbian"
+   ],
+   "slovak": [
+    "slovak"
+   ],
+   "slovenian": [
+    "slovenian",
+    "slovene"
+   ],
+   "lithuanian": [
+    "lithuanian"
+   ],
+   "latvian": [
+    "latvian"
+   ],
+   "estonian": [
+    "estonian"
+   ],
+   "vietnamese": [
+    "vietnamese"
+   ],
+   "thai": [
+    "thai"
+   ],
+   "indonesian": [
+    "indonesian"
+   ],
+   "persian": [
+    "persian",
+    "farsi"
+   ],
+   "urdu": [
+    "urdu"
+   ],
+   "swahili": [
+    "swahili"
+   ],
+   "english": [
+    "english",
+    "inglés",
+    "ingles"
+   ],
+   "hindi": [
+    "hindi"
+   ],
+   "bengali": [
+    "bengali",
+    "bangla"
+   ]
+  },
+  "market_words": {
+   "german": [
+    "dach"
+   ],
+   "dutch": [
+    "benelux"
+   ],
+   "swedish": [
+    "nordic",
+    "nordics",
+    "scandinavia",
+    "scandinavian"
+   ]
+  }
+ }
+}

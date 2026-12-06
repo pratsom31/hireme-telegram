@@ -1,0 +1,152 @@
+[
+ {
+  "name": "Stripe",
+  "kind": "greenhouse",
+  "token": "stripe"
+ },
+ {
+  "name": "Databricks",
+  "kind": "greenhouse",
+  "token": "databricks"
+ },
+ {
+  "name": "OpenAI",
+  "kind": "ashby",
+  "token": "openai"
+ },
+ {
+  "name": "Anthropic",
+  "kind": "greenhouse",
+  "token": "anthropic"
+ },
+ {
+  "name": "Datadog",
+  "kind": "greenhouse",
+  "token": "datadog"
+ },
+ {
+  "name": "GitLab",
+  "kind": "greenhouse",
+  "token": "gitlab"
+ },
+ {
+  "name": "n8n",
+  "kind": "ashby",
+  "token": "n8n"
+ },
+ {
+  "name": "SumUp",
+  "kind": "greenhouse",
+  "token": "sumup"
+ },
+ {
+  "name": "Celonis",
+  "kind": "greenhouse",
+  "token": "celonis"
+ },
+ {
+  "name": "Notion",
+  "kind": "ashby",
+  "token": "notion"
+ },
+ {
+  "name": "Elastic",
+  "kind": "greenhouse",
+  "token": "elastic"
+ },
+ {
+  "name": "MongoDB",
+  "kind": "greenhouse",
+  "token": "mongodb"
+ },
+ {
+  "name": "Intercom",
+  "kind": "greenhouse",
+  "token": "intercom"
+ },
+ {
+  "name": "Okta",
+  "kind": "greenhouse",
+  "token": "okta"
+ },
+ {
+  "name": "Twilio",
+  "kind": "greenhouse",
+  "token": "twilio"
+ },
+ {
+  "name": "Braze",
+  "kind": "greenhouse",
+  "token": "braze"
+ },
+ {
+  "name": "Figma",
+  "kind": "greenhouse",
+  "token": "figma"
+ },
+ {
+  "name": "Klaviyo",
+  "kind": "greenhouse",
+  "token": "klaviyo"
+ },
+ {
+  "name": "Cohere",
+  "kind": "ashby",
+  "token": "cohere"
+ },
+ {
+  "name": "ElevenLabs",
+  "kind": "ashby",
+  "token": "elevenlabs"
+ },
+ {
+  "name": "Supabase",
+  "kind": "ashby",
+  "token": "supabase"
+ },
+ {
+  "name": "Vercel",
+  "kind": "greenhouse",
+  "token": "vercel"
+ },
+ {
+  "name": "Qonto",
+  "kind": "ashby",
+  "token": "qonto"
+ },
+ {
+  "name": "ClickHouse",
+  "kind": "ashby",
+  "token": "clickhouse"
+ },
+ {
+  "name": "Synthesia",
+  "kind": "ashby",
+  "token": "synthesia"
+ },
+ {
+  "name": "Scale AI",
+  "kind": "greenhouse",
+  "token": "scaleai"
+ },
+ {
+  "name": "Perplexity",
+  "kind": "ashby",
+  "token": "perplexity"
+ },
+ {
+  "name": "DeepL",
+  "kind": "ashby",
+  "token": "deepl"
+ },
+ {
+  "name": "PagerDuty",
+  "kind": "greenhouse",
+  "token": "pagerduty"
+ },
+ {
+  "name": "Pennylane",
+  "kind": "ashby",
+  "token": "pennylane"
+ }
+]

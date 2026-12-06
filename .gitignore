@@ -1,0 +1,30 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# memory / state
+.state/
+state*.json
+*.state.json
+
+# your personal data: real profile, CVs, generated documents
+profile.json
+cv.*
+cv/
+cvs/
+*.pdf
+*.docx
+outputs/
+
+# python / os
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+log/
+*.log
+.DS_Store
+

@@ -1,0 +1,68 @@
+{
+  "_comment": "Example profile for HireMe. Copy to profile.json (gitignored) and edit, or run: python -m bots.hireme --setup path/to/your_cv.md",
+  "name": "Alex Rivera",
+  "headline": "Junior AI engineer with a product and sales background",
+  "location": "Barcelona, Spain",
+  "email": "alex.rivera@example.com",
+  "links": ["https://github.com/example", "https://www.linkedin.com/in/example"],
+  "languages": ["English (native)", "Spanish (B2)"],
+
+  "targets": {
+    "roles": ["AI Engineer", "Machine Learning Engineer", "LLM Engineer", "AI Solutions Engineer", "Sales Engineer"],
+    "archetypes": ["Agentic / Automation", "AI Forward Deployed", "AI Solutions Architect"],
+    "seniority": ["junior", "mid"],
+    "remote": "remote or hybrid",
+    "min_salary_eur": 35000,
+    "must_have": [],
+    "deal_breakers": ["unpaid", "commission only", "relocation to US required", "10+ years"]
+  },
+
+  "search": {
+    "queries": [
+      {"what": "AI engineer", "where": "Barcelona"},
+      {"what": "LLM engineer", "where": "Spain"},
+      {"what": "machine learning engineer", "where": "Remote"}
+    ],
+    "adzuna_country": "es",
+    "max_age_days": 7,
+    "results_per_query": 30
+  },
+
+  "scoring": {
+    "min_score": 3.5,
+    "max_llm_calls_per_run": 25,
+    "max_messages_per_run": 10
+  },
+
+  "cv": {
+    "summary": "AI engineer in training (MSc Machine Learning & AI) who has shipped scrapers, LLM scoring pipelines and Telegram bots end to end. Previously sold B2B software, so I build things people actually pay for.",
+    "skills": ["Python", "LLM APIs", "Prompt engineering", "RAG", "pandas", "scikit-learn", "SQL", "JavaScript", "Git", "Telegram Bot API"],
+    "experience": [
+      {
+        "title": "Freelance automation developer",
+        "company": "Self-employed",
+        "dates": "2025 – present",
+        "bullets": [
+          "Built a scheduled scraping + LLM scoring pipeline that sends ranked alerts to Telegram",
+          "Delivered small e-commerce automations for 3 clients"
+        ]
+      },
+      {
+        "title": "Account Executive",
+        "company": "Example SaaS Ltd",
+        "dates": "2022 – 2025",
+        "bullets": [
+          "Closed mid-market deals in a high-ticket education product",
+          "Ran discovery calls and wrote proposals for technical buyers"
+        ]
+      }
+    ],
+    "education": [
+      {"degree": "MSc Machine Learning & AI", "school": "Example University", "dates": "2025 – 2027"},
+      {"degree": "BSc Neuroscience", "school": "Example College", "dates": "2015 – 2018"}
+    ],
+    "projects": [
+      {"name": "Job Alert Bot", "description": "Open-source bot that watches job boards, scores them and posts the best to Telegram."}
+    ]
+  }
+}

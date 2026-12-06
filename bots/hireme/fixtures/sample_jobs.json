@@ -1,0 +1,44 @@
+[
+  {
+    "id": "sample:1", "source": "Sample", "posted_days_ago": 1,
+    "title": "AI Engineer (LLM Agents)", "company": "Northwind Robotics (fictional)",
+    "location": "Barcelona, Spain (hybrid)", "url": "https://example.com/jobs/1",
+    "salary": "45000–55000 EUR", "remote": false,
+    "description": "We're building agentic workflows that automate back-office operations for logistics clients. You'll design LLM pipelines in Python, write prompt engineering and evaluation harnesses, integrate tools via APIs, and work directly with customers to scope and deploy prototypes fast. Stack: Python, LLM APIs (OpenAI, Groq), RAG, SQL, Git. 1-3 years experience or a strong portfolio. Hybrid in Barcelona, 2 days office. English required, Spanish a plus."
+  },
+  {
+    "id": "sample:2", "source": "Sample", "posted_days_ago": 3,
+    "title": "Junior Machine Learning Engineer", "company": "Lumen Health Analytics (fictional)",
+    "location": "Remote (EU)", "url": "https://example.com/jobs/2",
+    "salary": "", "remote": true,
+    "description": "Join our data team to train and monitor scikit-learn and PyTorch models on clinical operations data. You'll own feature pipelines in pandas and SQL, run experiments, and write clear reports for non-technical stakeholders. MSc in ML or related field in progress or completed. Remote within the EU, flexible hours."
+  },
+  {
+    "id": "sample:3", "source": "Sample", "posted_days_ago": 2,
+    "title": "Sales Engineer — AI Platform", "company": "Quantico Cloud (fictional)",
+    "location": "Madrid, Spain", "url": "https://example.com/jobs/3",
+    "salary": "40000 EUR + OTE", "remote": false,
+    "description": "Partner with account executives to run discovery calls and technical demos of our LLM platform for enterprise buyers in Spain. You'll build quick proofs of concept in Python, answer security questionnaires and translate business problems into solution designs. Prior B2B sales or account management experience strongly preferred. Spanish and English fluency required."
+  },
+  {
+    "id": "sample:4", "source": "Sample", "posted_days_ago": 1,
+    "title": "Senior Staff Principal ML Architect", "company": "MegaCorp Global (fictional)",
+    "location": "New York, USA", "url": "https://example.com/jobs/4",
+    "salary": "", "remote": false,
+    "description": "Rockstar ninja wanted. 10+ years of experience leading ML platforms at FAANG scale, PhD required, relocation to US required. On-site 5 days a week. Must own a 40-person org from day one."
+  },
+  {
+    "id": "sample:5", "source": "Sample", "posted_days_ago": 5,
+    "title": "Growth Marketing Intern", "company": "Pixel & Pine (fictional)",
+    "location": "Barcelona, Spain", "url": "https://example.com/jobs/5",
+    "salary": "unpaid", "remote": false,
+    "description": "Unpaid internship helping our social media team schedule Instagram posts and write captions. Canva experience a plus. 6 months, full time, in office."
+  },
+  {
+    "id": "sample:6", "source": "Sample", "posted_days_ago": 2,
+    "title": "LLM Solutions Engineer", "company": "Brightline Automation (fictional)",
+    "location": "Remote (Spain)", "url": "https://example.com/jobs/6",
+    "salary": "38000–48000 EUR", "remote": true,
+    "description": "Help small businesses adopt AI: you'll build Telegram and WhatsApp bots, scraping pipelines and LLM scoring workflows in Python, deploy them on GitHub Actions or serverless, and run onboarding calls with clients. We value people who've shipped side projects end to end and can explain tech to non-technical owners. Prompt engineering, JavaScript and SQL useful."
+  }
+]
