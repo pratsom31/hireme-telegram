@@ -95,7 +95,7 @@ def test_adzuna_reads_more_than_page_one_and_stops_when_a_page_is_short(monkeypa
     assert len(urls) == 1
 
 
-# ---- Quinn M1 review fixes -------------------------------------------------
+# ---- Code review fixes -------------------------------------------------
 PROFILE_L = {"languages": ["English (native)", "Bengali (native)", "Hindi (fluent)", "Spanish (in progress)"]}
 _PAD = " We are a growing team and you will work with customers every day to build great things together."
 
